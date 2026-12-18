@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>गीत मोहिनी वेलफेयर समिति – Geet Mohini Welfare Committee, Bhopal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfaf7;--ink:#1d2433;--mut:#5d6575;--line:#e4e0d6;--card:#fff;--plum:#6d2a62;--blue:#2467b0;--sky:#2f8fd4;--green:#6cbf44;--orange:#f07e26;--red:#c8322d;--yellow:#f8b525;--sand:#f1ead2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Mukta",system-ui,sans-serif;line-height:1.55;min-height:100vh}
+h1,h2{font-family:"Tiro Devanagari Hindi",Georgia,serif;font-weight:400;margin:0}
+.strip{height:6px;background:linear-gradient(90deg,var(--plum) 0 16.6%,var(--orange) 0 33.3%,var(--green) 0 50%,var(--yellow) 0 66.6%,var(--sky) 0 83.3%,var(--red) 0)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px 48px}
+#home{text-align:center;padding-top:28px}
+#home img{width:min(300px,72vw);height:auto}
+#home h1{font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.25;color:var(--plum);margin-top:8px}
+.en{font-size:1.1rem;font-weight:500;margin:4px 0}
+.addr{color:var(--mut);margin:0 0 20px}
+.officer{display:inline-block;background:var(--sand);border-radius:10px;padding:10px 20px;margin-bottom:26px}
+.officer small{display:block;color:var(--mut);font-size:.85rem}
+.officer b{font-size:1.2rem;font-family:"Tiro Devanagari Hindi",serif;font-weight:400}
+.cta{display:grid;gap:12px;max-width:420px;margin:0 auto}
+.btn{display:block;width:100%;padding:16px;border:0;border-radius:12px;background:var(--plum);color:#fff;font:inherit;font-weight:700;font-size:1.1rem;text-align:center;text-decoration:none;cursor:pointer}
+.btn.sec{background:#fff;color:var(--plum);border:2px solid var(--plum)}
+.btn.sm{padding:12px;font-size:1rem}
+.back{background:none;border:0;color:var(--blue);font:inherit;font-size:1rem;padding:18px 0 8px;cursor:pointer}
+h2{font-size:1.7rem;margin:4px 0 14px}
+.search{display:flex;background:#fff;border:2px solid var(--ink);border-radius:12px;overflow:hidden}
+.search input{flex:1;min-width:0;border:0;padding:14px 16px;font:inherit;font-size:1.05rem;outline:0;background:transparent}
+.search:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px rgba(36,103,176,.2)}
+.search button{border:0;background:var(--ink);color:#fff;padding:0 18px;font:inherit;font-weight:700;cursor:pointer}
+.hint{font-size:.88rem;color:var(--mut);margin:8px 2px 14px}
+#count{color:var(--mut);margin:0 0 8px}
+.list{background:var(--card);border:1px solid var(--line);border-radius:12px;max-height:68vh;overflow:auto}
+.row{display:grid;grid-template-columns:76px 1fr auto;gap:12px;align-items:center;padding:11px 14px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.hno{font-weight:700;background:var(--sand);border-radius:6px;padding:3px 6px;text-align:center;font-size:.92rem}
+.nm b{font-weight:500;font-size:1.05rem}
+.nm span{display:block;color:var(--mut);font-size:.9rem}
+.pay{border:1px solid var(--plum);background:#fff;color:var(--plum);padding:7px 16px;border-radius:8px;font:inherit;font-weight:700;cursor:pointer}
+.pay:hover{background:var(--plum);color:#fff}
+.empty{padding:28px;text-align:center;color:var(--mut)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+form{display:grid;gap:14px}
+label{font-weight:700;font-size:.92rem;display:block;margin-bottom:4px}
+input[type=text],select{width:100%;padding:12px;border:1px solid #cfcabb;border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid rgba(36,103,176,.35);outline-offset:1px}
+.cb{position:relative}
+.dd{position:absolute;left:0;right:0;top:100%;z-index:10;margin:4px 0 0;padding:4px;list-style:none;background:#fff;border:1px solid #cfcabb;border-radius:10px;box-shadow:0 8px 24px rgba(29,36,51,.15);max-height:260px;overflow:auto}
+.dd li{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:center;padding:9px 10px;border-radius:8px;cursor:pointer}
+.dd li:hover,.dd li.on{background:var(--sand)}
+.dd .hno{font-size:.85rem}
+.dd b{font-weight:500}
+.dd small{display:block;color:var(--mut)}
+.dd .none{display:block;color:var(--mut);cursor:default}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.chk input{margin-top:5px;width:18px;height:18px}
+.err{color:var(--red);min-height:1.2em;font-size:.9rem}
+.sum{background:var(--sand);border-radius:10px;padding:12px 14px;margin:0 0 14px}
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.qrc{text-align:center;margin-top:16px}
+.qr{display:inline-block;background:#fff;padding:12px;border:1px solid var(--line);border-radius:12px}
+#qrbox{width:190px;height:190px}
+.note{color:var(--mut);font-size:.9rem}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="strip"></div>
+<div class="wrap">
+
+<section id="home">
+<img src="logo.jpg" alt="Geet Mohini Phase 6 logo">
+<h1>गीत मोहिनी वेलफेयर समिति</h1>
+<div class="en">Geet Mohini Welfare Committee – Phase 6</div>
+<p class="addr">के-सेक्टर, अयोध्या नगर, भोपाल – 462041</p>
+<div class="officer"><small>निर्वाचन अधिकारी · Election Officer</small><b id="off"></b></div>
+<div class="cta">
+<a class="btn" href="#pay">Pay Now</a>
+<a class="btn sec" href="#families">See Families</a>
+</div>
+</section>
+
+<section id="families" hidden>
+<button class="back" type="button" onclick="location.hash=''">← Back</button>
+<h2>निवासी सूची · Families</h2>
+<form class="search" role="search" onsubmit="return false">
+<input id="q" type="search" placeholder="Search name or house no." aria-label="Search by name or house number" autocomplete="off">
+<button type="button" id="clr">Clear</button>
+</form>
+<p class="hint">English ya हिंदी me search karein. Spelling alag ho (Tiwari / Tivari) tab bhi mil jayega.</p>
+<p id="count"></p>
+<div class="list" id="list" aria-live="polite"></div>
+</section>
+
+<section id="pay" hidden>
+<button class="back" type="button" onclick="location.hash=''">← Back</button>
+<h2>भुगतान · Pay Now</h2>
+<div class="panel">
+<form id="f" novalidate>
+<div class="cb"><label for="house">House No. / भवन क्र.</label><input id="house" type="text" autocomplete="off" placeholder="Type or pick house no." role="combobox" aria-expanded="false" aria-controls="dd-house"><ul class="dd" id="dd-house" role="listbox" hidden></ul></div>
+<div class="cb"><label for="owner">Owner name / भवन स्वामी</label><input id="owner" type="text" autocomplete="off" placeholder="Search name (English / हिंदी)" role="combobox" aria-expanded="false" aria-controls="dd-owner"><ul class="dd" id="dd-owner" role="listbox" hidden></ul></div>
+<div><label for="month">Month</label><select id="month"></select></div>
+<div><label for="amt">Amount (₹)</label><input id="amt" type="text" inputmode="decimal" autocomplete="off" placeholder="Enter amount"></div>
+<label class="chk"><input id="consent" type="checkbox"><span>I confirm the details are correct and this payment is towards Geet Mohini Phase 6 society dues.</span></label>
+<div class="err" id="err" role="alert"></div>
+<button class="btn" type="submit">Continue to Pay</button>
+</form>
+<p class="note">Apna naam nahi pata? <a href="#families">Families list</a> me dhundh kar "Pay" dabayein.</p>
+</div>
+
+<div id="done" class="panel" style="margin-top:16px" hidden>
+<div class="sum" id="sum"></div>
+<b>Apna UPI app chunein</b>
+<div class="apps">
+<a id="gpay" class="btn sm" href="#">Google Pay</a>
+<a id="phonepe" class="btn sm" href="#">PhonePe</a>
+<a id="paytm" class="btn sm" href="#">Paytm</a>
+<a id="navi" class="btn sm" href="#">Navi</a>
+</div>
+<a id="upilink" class="btn sm sec" href="#">Other UPI app (BHIM, bank apps…)</a>
+<div class="qrc"><div class="qr"><div id="qrbox"></div></div>
+<p style="margin:8px 0 0">Ya QR scan karein · UPI ID: <b id="upiid"></b></p></div>
+<p class="note">Payment ke baad transaction ID / screenshot sambhal kar rakhein.</p>
+</div>
+</section>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+/* ===== EDIT HERE ===== */
+var UPI="9131705898-1@nyes",NAME="Geet Mohini Phase 6";
+var OFFICER="डॉ. रमाकांत गुप्ता";
+/* house|hindi|english|title (s=Smt./श्रीमती, d=Dr./डॉ.) */
+var DATA=`01|अजय तिवारी|Ajay Tiwari
+02|राकेश सिंह परिहार|Rakesh Singh Parihar
+03|अतुल खरे|Atul Khare
+04|सुमित खरे एवं केशव शर्मा|Sumit Khare & Keshav Sharma
+04-A|शर्मा|Sharma
+05|एम.एल. यादव|M.L. Yadav
+06|रीना रावत|Reena Rawat|s
+07|महेश पटेल|Mahesh Patel
+08|वंदना सरवर|Vandana Sarwar|s
+09|अजय कुलकर्णी|Ajay Kulkarni
+10|आलोक संजर|Alok Sanjar
+11|गौतम सवाईतुल|Gautam Sawaitul
+12|आर.के. रघुवंशी|R.K. Raghuvanshi
+13|एम.सी. जॉन|M.C. John
+14|आलोक श्रीवास्तव|Alok Shrivastava
+15|एच.आर. भार्मा|H.R. Bharma
+16|गजानंद धुलोत्रे|Gajanand Dhulotre
+17-18|प्रमोद कुमार जैन|Pramod Kumar Jain
+19|बीनू सैमुअल|Binu Samuel
+19-A|जे.एस. रघुवंशी|J.S. Raghuvanshi
+20|अमित कुमार|Amit Kumar
+20-A|मनोज समाधिया|Manoj Samadhiya
+21|नवीन तिवारी|Naveen Tiwari
+22|शीलचंद गुप्ता|Sheelchand Gupta
+23|जी.आर. खंडेलवाल|G.R. Khandelwal
+24|आर.एस. श्रीवास्तव|R.S. Shrivastava
+25|ए.के. घोष|A.K. Ghosh
+26|बी.एस. भारद्वाज|B.S. Bhardwaj
+27|साजू जॉय|Saju Joy
+28|टी.ओ. चेरियन|T.O. Cherian
+29|अमित पांडेय|Amit Pandey
+30|जीतेश बंसल|Jitesh Bansal
+30-A|एम.टी. मैथ्यू|M.T. Mathew
+31|एल.एन. गेहलोत|L.N. Gehlot
+31-A|एस.के. धुर्वे|S.K. Dhurve
+32|देवाशीष विश्वास|Debashish Biswas
+33|सुबोध खरे|Subodh Khare
+34|आई. थॉमस|I. Thomas
+35|देवेश वर्मा|Devesh Verma
+36|चाको वर्गीज|Chacko Varghese
+37|जी.एस. कुशवाह|G.S. Kushwaha
+38|इन्द्रकुमार बच्चानी|Indrakumar Bachhani
+39|एस.एस. चौरसिया|S.S. Chourasia
+40|दत्ता भारने|Datta Bharne
+41-42|जगजीत सिंह|Jagjit Singh
+43|श्याम मोहन तिवारी|Shyam Mohan Tiwari
+44|अंकिता विजयवर्गीय|Ankita Vijayvargiya|s
+45|दिनेश सिंह तोमर|Dinesh Singh Tomar
+46|आर.बी. गौर|R.B. Gaur
+47|लालू जॉर्ज|Lalu George
+48|शीजू मैथ्यू|Sheeju Mathew|s
+49|गनपत राओ देशमुख|Ganpat Rao Deshmukh
+50|नवनीत कुमार जोशी|Navneet Kumar Joshi
+51|प्रवीण कुमार जैन|Praveen Kumar Jain
+52|जितेन्द्र निगम|Jitendra Nigam
+53|आर.के. शर्मा|R.K. Sharma
+54|रमेश नायक|Ramesh Nayak
+54-A-1|सतीश सक्सेना|Satish Saxena
+54-A-2|मिलन सोनी|Milan Soni
+54-A-4|पद्मा पलैया|Padma Palaiya|s
+55|एस.के. ग्रेवाल|S.K. Grewal
+56|सरिता|Sarita|s
+57|बी.डी. इंगले|B.D. Ingle
+58|प्रीति गोहिया|Preeti Gohiya|s
+59|के.के. खरे|K.K. Khare
+60|राजेश सिंह|Rajesh Singh
+61|राजेश कुशवाह|Rajesh Kushwaha
+62|आर. भारद्वाज|R. Bhardwaj
+63-A|प्रणित सिजरिया|Pranit Sijaria|s
+63-B|रमाकांत गुप्ता|Ramakant Gupta|d
+64-A|एल.आर. चौरे|L.R. Chaure
+64-B|आलोक असाटी|Alok Asati
+65-A|माधुरी गुप्ता|Madhuri Gupta|sd
+65-B|सुनीत सिजरिया|Suneet Sijaria
+65-A-1|टी.के. बेनर्जी|T.K. Banerjee
+65-A-2|अंशु गोयल|Anshu Goyal|s
+65-B-1|अजय शर्मा|Ajay Sharma
+65-B-2|अजय शर्मा|Ajay Sharma
+67|वीणा वर्मा|Veena Verma|s
+68|संजय भटनागर|Sanjay Bhatnagar
+69|एस.के. चौकसे|S.K. Chouksey
+70|जेनेन्द्र छाबड़ा|Jenendra Chhabra
+71|अमरीश सिंह|Amrish Singh
+72|पी.के. सचान|P.K. Sachan
+73|राहुल रसालकर|Rahul Rasalkar
+74|जे.पी. शर्मा|J.P. Sharma
+75|के.के. गौतम|K.K. Gautam
+76|पी.एन. सोनी|P.N. Soni
+77|राकेश वर्मा|Rakesh Verma
+78|सुनील परनाम|Sunil Parnam
+79|संजय सिलाकारी|Sanjay Silakari
+80|उर्मिला भदौरिया|Urmila Bhadauriya|s
+81|आनंद तिवारी|Anand Tiwari
+82|सुशील श्रीवास्तव|Sushil Shrivastava
+83|एम.के. सिंह|M.K. Singh
+84|राजेश कुमार मीना|Rajesh Kumar Meena
+85|अरविंद श्रीवास्तव|Arvind Shrivastava
+86|ए.के. दीक्षित|A.K. Dixit
+87|संजय जैन|Sanjay Jain
+88|पी.पी. प्रशांत|P.P. Prashant|d
+89|पी.पी. प्रशांत|P.P. Prashant|d
+90|बी.पी. सिंह|B.P. Singh
+91|के. प्रसाद|K. Prasad
+92|कविता|Kavitha|d
+93|गौरव पाण्डे|Gaurav Pandey
+94|ऊषा सोलंकी|Usha Solanki|s
+95|नमिता परमार|Namita Parmar|s
+96|आशुतोष असाटी|Ashutosh Asati
+97|टी.आर. रोहित|T.R. Rohit
+98|रंजीथा रोहित|Ranjitha Rohit|s
+99|राजेन्द्र कुमार गुप्ता|Rajendra Kumar Gupta
+100|राजीव कुमार शर्मा|Rajeev Kumar Sharma
+101|सोना शाक्यवार|Sona Shakyawar
+102|ए.के. जैन|A.K. Jain
+103|हर्षल वैष्णव|Harshal Vaishnav
+104|आर.के. जैन|R.K. Jain
+105|एम.पी. सिंह|M.P. Singh
+106|बी. दासन|B. Dasan
+107|अमित गुप्ता|Amit Gupta
+108|राजीव गर्ग|Rajeev Garg
+109|वैभव गुप्ता|Vaibhav Gupta
+110|एस.के. गुप्ता|S.K. Gupta
+111|के.पी. साहा|K.P. Saha
+112|विशाल सिंह|Vishal Singh
+113|आर.पी. श्रीवास्तव|R.P. Shrivastava
+114|हेमंत राजपूत|Hemant Rajput
+115|एल.पी. अहिरवार|L.P. Ahirwar
+116|ज्योति गुर्जर|Jyoti Gurjar|s
+117|एस. सुरेश|S. Suresh
+118|मनीष जौहरी|Manish Johri
+119|सुधीर यादव|Sudhir Yadav
+121|नीरज कुमार|Neeraj Kumar
+122|पीटर करकेट्टा|Peter Kerketta
+123|विपिन अग्रवाल|Vipin Agrawal
+124|कलपतरु शर्मा|Kalpataru Sharma
+125|पूजा ओझा सिंह|Pooja Ojha Singh|s
+126|अनूप ओझा|Anoop Ojha`;
+/* ===== END EDIT ===== */
+
+var $=function(i){return document.getElementById(i)};
+$("off").textContent=OFFICER;$("upiid").textContent=UPI;
+/* routing */
+function route(){var h=location.hash.slice(1);["home","families","pay"].forEach(function(s){$(s).hidden=(s!==(h==="families"||h==="pay"?h:"home"))});window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);route();
+/* families + search */
+var TI={s:["श्रीमती ","Smt. "],d:["डॉ. ","Dr. "],sd:["श्रीमती डॉ. ","Smt. Dr. "]};
+function key(w){w=w.toLowerCase().replace(/[^a-z]/g,"");
+w=w.replace(/w/g,"v").replace(/ph/g,"f").replace(/z/g,"j").replace(/chh|ch/g,"c").replace(/kh|gh|th|dh|bh|sh|jh/g,function(m){return m[0]}).replace(/(.)\1+/g,"$1");
+return w?w[0]+w.slice(1).replace(/[aeiouy]/g,""):""}
+var R=DATA.split("\n").map(function(l){var p=l.split("|"),t=TI[p[3]]||["",""];
+return{h:p[0],hi:t[0]+p[1],en:t[1]+p[2],hl:p[0].toLowerCase(),keys:p[2].split(/[\s.&]+/).map(key).filter(Boolean),low:p[2].toLowerCase()}});
+var SKIP={shri:1,sri:1,shree:1,smt:1,dr:1,mr:1,mrs:1,ji:1};
+function match(r,toks){return toks.every(function(t){
+if(/[\u0900-\u097f]/.test(t))return r.hi.indexOf(t)>-1;
+if(/\d/.test(t))return r.hl.indexOf(t)===0||r.hl.indexOf("-"+t)>-1;
+if(r.low.indexOf(t)>-1)return true;
+var k=key(t);return k&&r.keys.some(function(x){return x.indexOf(k)===0})})}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function render(){var v=$("q").value.trim().toLowerCase(),toks=v.split(/[\s.,]+/).filter(function(t){return t&&!SKIP[t]});
+var out=toks.length?R.filter(function(r){return match(r,toks)}):R;
+$("count").textContent=toks.length?out.length+" of "+R.length+" matches":R.length+" families";
+$("list").innerHTML=out.length?out.map(function(r){return'<div class="row"><span class="hno">'+esc(r.h)+'</span><div class="nm"><b>'+esc(r.hi)+'</b><span>'+esc(r.en)+'</span></div><button class="pay" data-h="'+esc(r.h)+'">Pay</button></div>'}).join(""):'<div class="empty">Koi naam nahi mila. Doosri spelling ya sirf surname try karein.</div>'}
+$("q").addEventListener("input",render);
+$("clr").addEventListener("click",function(){$("q").value="";render();$("q").focus()});
+$("list").addEventListener("click",function(e){var b=e.target.closest(".pay");if(!b)return;
+var r=R.filter(function(x){return x.h===b.dataset.h})[0];$("house").value=r.h;$("owner").value=r.en;$("done").hidden=true;location.hash="pay"});
+/* searchable dropdowns for house + name */
+function pick(r){$("house").value=r.h;$("owner").value=r.en;closeAll()}
+function closeAll(){["house","owner"].forEach(function(i){$("dd-"+i).hidden=true;$(i).setAttribute("aria-expanded","false")})}
+function combo(id){var inp=$(id),dd=$("dd-"+id),res=[],cur=-1;
+function open(){var toks=inp.value.trim().toLowerCase().split(/[\s.,]+/).filter(function(t){return t&&!SKIP[t]});
+res=(toks.length?R.filter(function(r){return match(r,toks)}):R).slice(0,40);cur=-1;
+dd.innerHTML=res.length?res.map(function(r,i){return'<li role="option" data-i="'+i+'"><span class="hno">'+esc(r.h)+'</span><span><b>'+esc(r.hi)+'</b><small>'+esc(r.en)+'</small></span></li>'}).join(""):'<li class="none">Koi match nahi. Aap seedha type bhi kar sakte hain.</li>';
+dd.hidden=false;inp.setAttribute("aria-expanded","true")}
+function hl(){[].forEach.call(dd.children,function(li,i){li.classList.toggle("on",i===cur)});var c=dd.children[cur];if(c)c.scrollIntoView({block:"nearest"})}
+inp.addEventListener("input",open);inp.addEventListener("focus",open);
+inp.addEventListener("keydown",function(e){if(dd.hidden&&e.key==="ArrowDown"){open();return}
+if(e.key==="ArrowDown"){e.preventDefault();cur=Math.min(cur+1,res.length-1);hl()}
+else if(e.key==="ArrowUp"){e.preventDefault();cur=Math.max(cur-1,0);hl()}
+else if(e.key==="Enter"&&cur>-1&&!dd.hidden){e.preventDefault();pick(res[cur])}
+else if(e.key==="Escape"||e.key==="Tab")closeAll()});
+dd.addEventListener("mousedown",function(e){e.preventDefault();var li=e.target.closest("li[data-i]");if(li)pick(res[+li.dataset.i])})}
+combo("house");combo("owner");
+document.addEventListener("click",function(e){if(!e.target.closest(".cb"))closeAll()});
+/* payment */
+var AND=/android/i.test(navigator.userAgent);
+function qs(note,am){return"pa="+UPI+"&pn="+encodeURIComponent(NAME)+"&cu=INR"+(am?"&am="+am:"")+(note?"&tn="+encodeURIComponent(note):"")}
+function link(n,a){return"upi://pay?"+qs(n,a)}
+// Android: open the exact app by package; iPhone: app URL scheme
+function app(pkg,scheme,n,a){return AND?"intent://pay?"+qs(n,a)+"#Intent;scheme=upi;package="+pkg+";end":scheme+qs(n,a)}
+(function(){var s=$("month"),n=new Date(),M=["January","February","March","April","May","June","July","August","September","October","November","December"];
+for(var i=-2;i<=9;i++){var d=new Date(n.getFullYear(),n.getMonth()+i,1),o=document.createElement("option");o.value=o.textContent=M[d.getMonth()]+" "+d.getFullYear();if(i===0)o.selected=true;s.appendChild(o)}})();
+var qr;try{qr=new QRCode($("qrbox"),{text:link(""),width:190,height:190,correctLevel:QRCode.CorrectLevel.M})}catch(e){$("qrbox").textContent="QR unavailable – use the UPI ID"}
+$("f").addEventListener("submit",function(e){e.preventDefault();
+var h=$("house").value.trim(),o=$("owner").value.trim(),m=$("month").value,raw=$("amt").value.replace(/[₹,\s]/g,""),am="";
+if(!h||!o){$("err").textContent="Please enter house number and owner name.";return}
+if(raw){if(!/^\d+(\.\d{1,2})?$/.test(raw)||parseFloat(raw)<=0){$("err").textContent="Please enter a valid amount.";return}am=parseFloat(raw).toFixed(2)}
+if(!$("consent").checked){$("err").textContent="Please accept the confirmation to continue.";return}
+$("err").textContent="";var note="House "+h+" - "+m;
+$("sum").innerHTML="House No.: <b>"+esc(h)+"</b><br>Owner: <b>"+esc(o)+"</b><br>Month: <b>"+esc(m)+"</b>"+(am?"<br>Amount: <b>₹"+am+"</b>":"");
+$("upilink").href=link(note,am);
+$("gpay").href=app("com.google.android.apps.nbu.paisa.user","tez://upi/pay?",note,am);
+$("phonepe").href=app("com.phonepe.app","phonepe://pay?",note,am);
+$("paytm").href=app("net.one97.paytm","paytmmp://pay?",note,am);
+$("navi").href=app("com.naviapp","upi://pay?",note,am);
+try{if(qr)qr.makeCode(link(note,am))}catch(x){}
+$("done").hidden=false;$("done").scrollIntoView({behavior:"smooth"})});
+render();
+</script>
+</body>
+</html>
