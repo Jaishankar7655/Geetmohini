@@ -19,9 +19,6 @@ h1,h2{font-family:"Tiro Devanagari Hindi",Georgia,serif;font-weight:400;margin:0
 #home h1{font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.25;color:var(--plum);margin-top:8px}
 .en{font-size:1.1rem;font-weight:500;margin:4px 0}
 .addr{color:var(--mut);margin:0 0 20px}
-.officer{display:inline-block;background:var(--sand);border-radius:10px;padding:10px 20px;margin-bottom:26px}
-.officer small{display:block;color:var(--mut);font-size:.85rem}
-.officer b{font-size:1.2rem;font-family:"Tiro Devanagari Hindi",serif;font-weight:400}
 .cta{display:grid;gap:12px;max-width:420px;margin:0 auto}
 .btn{display:block;width:100%;padding:16px;border:0;border-radius:12px;background:var(--plum);color:#fff;font:inherit;font-weight:700;font-size:1.1rem;text-align:center;text-decoration:none;cursor:pointer}
 .btn.sec{background:#fff;color:var(--plum);border:2px solid var(--plum)}
@@ -77,7 +74,6 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 <h1>गीत मोहिनी वेलफेयर समिति</h1>
 <div class="en">Geet Mohini Welfare Committee – Phase 6</div>
 <p class="addr">के-सेक्टर, अयोध्या नगर, भोपाल – 462041</p>
-<div class="officer"><small>निर्वाचन अधिकारी · Election Officer</small><b id="off"></b></div>
 <div class="cta">
 <a class="btn" href="#pay">Pay Now</a>
 <a class="btn sec" href="#families">See Families</a>
@@ -134,7 +130,6 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 <script>
 /* ===== EDIT HERE ===== */
 var UPI="9131705898-1@nyes",NAME="Geet Mohini Phase 6";
-var OFFICER="डॉ. रमाकांत गुप्ता";
 /* house|hindi|english|title (s=Smt./श्रीमती, d=Dr./डॉ.) */
 var DATA=`01|अजय तिवारी|Ajay Tiwari
 02|राकेश सिंह परिहार|Rakesh Singh Parihar
@@ -276,7 +271,7 @@ var DATA=`01|अजय तिवारी|Ajay Tiwari
 /* ===== END EDIT ===== */
 
 var $=function(i){return document.getElementById(i)};
-$("off").textContent=OFFICER;$("upiid").textContent=UPI;
+$("upiid").textContent=UPI;
 /* routing */
 function route(){var h=location.hash.slice(1);["home","families","pay"].forEach(function(s){$(s).hidden=(s!==(h==="families"||h==="pay"?h:"home"))});window.scrollTo(0,0)}
 window.addEventListener("hashchange",route);route();
